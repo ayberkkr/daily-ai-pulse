@@ -4,24 +4,25 @@
 
 [![Daily Pulse](https://github.com/ayberkkr/daily-ai-pulse/actions/workflows/daily-pulse.yml/badge.svg)](https://github.com/ayberkkr/daily-ai-pulse/actions/workflows/daily-pulse.yml)
 ![License](https://img.shields.io/badge/License-MIT-blue.svg)
-![Last Updated](https://img.shields.io/badge/Son%20G%C3%BCncelleme-2026-12-04-amber)
+![Last Updated](https://img.shields.io/badge/Son%20G%C3%BCncelleme-2026-12-05-amber)
 
-## 🚀 Günün Radarı (2026-12-04)
-> En son güncelleme: **04 December 2026, 20:49 TRT** | [Tüm Raporu Oku →](reports/2026-12-04.md)
+## 🚀 Günün Radarı (2026-12-05)
+> En son güncelleme: **05 December 2026, 20:51 TRT** | [Tüm Raporu Oku →](reports/2026-12-05.md)
 
 ### 📄 Öne Çıkan AI Makaleleri
-- **[Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky](https://arxiv.org/abs/2612.05086)** — `80 upvotes` (Geon Yeong Park, Gayoung Lee, Jungho Lee et al.)
-- **[Agentic Geometric Perception](https://arxiv.org/abs/2612.06322)** — `61 upvotes` (Seokju Cho, Chan Hee Song, Abhishek Badki et al.)
-- **[From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training](https://arxiv.org/abs/2612.05163)** — `38 upvotes` (Zhe Hu, Rui Jiang, Ying Chen et al.)
+- **[Agentic Geometric Perception](https://arxiv.org/abs/2612.06322)** — `77 upvotes` (Seokju Cho, Chan Hee Song, Abhishek Badki et al.)
+- **[AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression](https://arxiv.org/abs/2612.05524)** — `48 upvotes` (Yuchao Gu, Guian Fang, Yiren Song et al.)
+- **[From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training](https://arxiv.org/abs/2612.05163)** — `39 upvotes` (Zhe Hu, Rui Jiang, Ying Chen et al.)
 
 ### ⚡ Trend Açık Kaynak Projeleri
-- **[tensorflow/tensorflow](https://github.com/tensorflow/tensorflow)** (⭐ `201,686`) — An Open Source Machine Learning Framework for Everyone
-- **[f/prompts.chat](https://github.com/f/prompts.chat)** (⭐ `179,268`) — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
-- **[huggingface/transformers](https://github.com/huggingface/transformers)** (⭐ `169,622`) — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. 
+- **[tensorflow/tensorflow](https://github.com/tensorflow/tensorflow)** (⭐ `201,388`) — An Open Source Machine Learning Framework for Everyone
+- **[f/prompts.chat](https://github.com/f/prompts.chat)** (⭐ `179,322`) — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
+- **[huggingface/transformers](https://github.com/huggingface/transformers)** (⭐ `169,653`) — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. 
 
 ## 📚 Arşiv
 | Tarih | Rapor |
 | :--- | :--- |
+| 2026-12-05 | [Raporu İncele](reports/2026-12-05.md) |
 | 2026-12-04 | [Raporu İncele](reports/2026-12-04.md) |
 | 2026-12-03 | [Raporu İncele](reports/2026-12-03.md) |
 | 2026-12-02 | [Raporu İncele](reports/2026-12-02.md) |
@@ -51,7 +52,6 @@
 | 2026-11-06 | [Raporu İncele](reports/2026-11-06.md) |
 | 2026-11-05 | [Raporu İncele](reports/2026-11-05.md) |
 | 2026-11-04 | [Raporu İncele](reports/2026-11-04.md) |
-| 2026-11-03 | [Raporu İncele](reports/2026-11-03.md) |
 
 ---
 
