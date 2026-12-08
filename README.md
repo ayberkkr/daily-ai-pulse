@@ -4,24 +4,25 @@
 
 [![Daily Pulse](https://github.com/ayberkkr/daily-ai-pulse/actions/workflows/daily-pulse.yml/badge.svg)](https://github.com/ayberkkr/daily-ai-pulse/actions/workflows/daily-pulse.yml)
 ![License](https://img.shields.io/badge/License-MIT-blue.svg)
-![Last Updated](https://img.shields.io/badge/Son%20G%C3%BCncelleme-2026-12-08-amber)
+![Last Updated](https://img.shields.io/badge/Son%20G%C3%BCncelleme-2026-12-09-amber)
 
-## 🚀 Günün Radarı (2026-12-08)
-> En son güncelleme: **08 December 2026, 01:39 TRT** | [Tüm Raporu Oku →](reports/2026-12-08.md)
+## 🚀 Günün Radarı (2026-12-09)
+> En son güncelleme: **09 December 2026, 00:15 TRT** | [Tüm Raporu Oku →](reports/2026-12-09.md)
 
 ### 📄 Öne Çıkan AI Makaleleri
-- **[ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments](https://arxiv.org/abs/2612.04464)** — `82 upvotes` (Yingpeng Ma, Yifei Leng, Yixin Huang et al.)
-- **[MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale](https://arxiv.org/abs/2612.07395)** — `46 upvotes` (Xunhao Lai, Vito Zhang, Yufeng Yang et al.)
-- **[CodeV: Taming Video Generation via Agentic Coding](https://arxiv.org/abs/2612.07890)** — `37 upvotes` (Longbin Ji, Wenxue Li, Kaifei Wang et al.)
+- **[Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds](https://arxiv.org/abs/2612.11222)** — `104 upvotes` (Hyunwook Choi, Jungho Lee, Hyunsung Kim et al.)
+- **[LoopMax: Aggressive Speculative Decoding for Looped Transformers](https://arxiv.org/abs/2612.11533)** — `62 upvotes` (Haiquan Lu, Zigeng Chen, Xinchao Wang)
+- **[ManyUp: Multi-View Any Feature Upsampling](https://arxiv.org/abs/2612.10935)** — `45 upvotes` (Hyeonseo Yu, Hyunah Ko, Mungyeom Kim et al.)
 
 ### ⚡ Trend Açık Kaynak Projeleri
-- **[tensorflow/tensorflow](https://github.com/tensorflow/tensorflow)** (⭐ `201,441`) — An Open Source Machine Learning Framework for Everyone
-- **[f/prompts.chat](https://github.com/f/prompts.chat)** (⭐ `179,429`) — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
-- **[huggingface/transformers](https://github.com/huggingface/transformers)** (⭐ `169,720`) — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. 
+- **[tensorflow/tensorflow](https://github.com/tensorflow/tensorflow)** (⭐ `201,451`) — An Open Source Machine Learning Framework for Everyone
+- **[f/prompts.chat](https://github.com/f/prompts.chat)** (⭐ `179,547`) — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
+- **[huggingface/transformers](https://github.com/huggingface/transformers)** (⭐ `169,757`) — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. 
 
 ## 📚 Arşiv
 | Tarih | Rapor |
 | :--- | :--- |
+| 2026-12-09 | [Raporu İncele](reports/2026-12-09.md) |
 | 2026-12-08 | [Raporu İncele](reports/2026-12-08.md) |
 | 2026-12-06 | [Raporu İncele](reports/2026-12-06.md) |
 | 2026-12-05 | [Raporu İncele](reports/2026-12-05.md) |
@@ -51,7 +52,6 @@
 | 2026-11-09 | [Raporu İncele](reports/2026-11-09.md) |
 | 2026-11-08 | [Raporu İncele](reports/2026-11-08.md) |
 | 2026-11-07 | [Raporu İncele](reports/2026-11-07.md) |
-| 2026-11-06 | [Raporu İncele](reports/2026-11-06.md) |
 
 ---
 
