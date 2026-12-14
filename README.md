@@ -4,24 +4,25 @@
 
 [![Daily Pulse](https://github.com/ayberkkr/daily-ai-pulse/actions/workflows/daily-pulse.yml/badge.svg)](https://github.com/ayberkkr/daily-ai-pulse/actions/workflows/daily-pulse.yml)
 ![License](https://img.shields.io/badge/License-MIT-blue.svg)
-![Last Updated](https://img.shields.io/badge/Son%20G%C3%BCncelleme-2026-12-13-amber)
+![Last Updated](https://img.shields.io/badge/Son%20G%C3%BCncelleme-2026-12-14-amber)
 
-## 🚀 Günün Radarı (2026-12-13)
-> En son güncelleme: **13 December 2026, 04:00 TRT** | [Tüm Raporu Oku →](reports/2026-12-13.md)
+## 🚀 Günün Radarı (2026-12-14)
+> En son güncelleme: **14 December 2026, 03:41 TRT** | [Tüm Raporu Oku →](reports/2026-12-14.md)
 
 ### 📄 Öne Çıkan AI Makaleleri
-- **[3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications](https://arxiv.org/abs/2612.17181)** — `128 upvotes` (Junwei He, Hongbo Ma, Qinfeng Xiao et al.)
-- **[Object Anchor:Scaling Instance-Centric Generative Video Rendering](https://arxiv.org/abs/2612.14777)** — `93 upvotes` (Liujia Ma, Yiming Hao, Jiewen Xiao et al.)
-- **[Understanding and Harnessing Latent Knowledge in Large Foundation Models](https://arxiv.org/abs/2612.17246)** — `86 upvotes` (Fei Shen, Linrui Xu, Chuancheng Shi et al.)
+- **[3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications](https://arxiv.org/abs/2612.17181)** — `136 upvotes` (Junwei He, Hongbo Ma, Qinfeng Xiao et al.)
+- **[PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://arxiv.org/abs/2612.17172)** — `97 upvotes` (Ruiyang Si, Guodong Lv, Jiayu Huang et al.)
+- **[Object Anchor:Scaling Instance-Centric Generative Video Rendering](https://arxiv.org/abs/2612.14777)** — `95 upvotes` (Liujia Ma, Yiming Hao, Jiewen Xiao et al.)
 
 ### ⚡ Trend Açık Kaynak Projeleri
-- **[tensorflow/tensorflow](https://github.com/tensorflow/tensorflow)** (⭐ `201,297`) — An Open Source Machine Learning Framework for Everyone
-- **[f/prompts.chat](https://github.com/f/prompts.chat)** (⭐ `179,911`) — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
-- **[huggingface/transformers](https://github.com/huggingface/transformers)** (⭐ `169,762`) — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. 
+- **[tensorflow/tensorflow](https://github.com/tensorflow/tensorflow)** (⭐ `201,315`) — An Open Source Machine Learning Framework for Everyone
+- **[f/prompts.chat](https://github.com/f/prompts.chat)** (⭐ `179,970`) — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
+- **[huggingface/transformers](https://github.com/huggingface/transformers)** (⭐ `169,795`) — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. 
 
 ## 📚 Arşiv
 | Tarih | Rapor |
 | :--- | :--- |
+| 2026-12-14 | [Raporu İncele](reports/2026-12-14.md) |
 | 2026-12-13 | [Raporu İncele](reports/2026-12-13.md) |
 | 2026-12-12 | [Raporu İncele](reports/2026-12-12.md) |
 | 2026-12-11 | [Raporu İncele](reports/2026-12-11.md) |
@@ -51,7 +52,6 @@
 | 2026-11-14 | [Raporu İncele](reports/2026-11-14.md) |
 | 2026-11-13 | [Raporu İncele](reports/2026-11-13.md) |
 | 2026-11-12 | [Raporu İncele](reports/2026-11-12.md) |
-| 2026-11-11 | [Raporu İncele](reports/2026-11-11.md) |
 
 ---
 
