@@ -4,24 +4,25 @@
 
 [![Daily Pulse](https://github.com/ayberkkr/daily-ai-pulse/actions/workflows/daily-pulse.yml/badge.svg)](https://github.com/ayberkkr/daily-ai-pulse/actions/workflows/daily-pulse.yml)
 ![License](https://img.shields.io/badge/License-MIT-blue.svg)
-![Last Updated](https://img.shields.io/badge/Son%20G%C3%BCncelleme-2026-12-15-amber)
+![Last Updated](https://img.shields.io/badge/Son%20G%C3%BCncelleme-2026-12-16-amber)
 
-## 🚀 Günün Radarı (2026-12-15)
-> En son güncelleme: **15 December 2026, 09:24 TRT** | [Tüm Raporu Oku →](reports/2026-12-15.md)
+## 🚀 Günün Radarı (2026-12-16)
+> En son güncelleme: **16 December 2026, 07:13 TRT** | [Tüm Raporu Oku →](reports/2026-12-16.md)
 
 ### 📄 Öne Çıkan AI Makaleleri
-- **[LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence](https://arxiv.org/abs/2612.16318)** — `130 upvotes` (LingSante Team)
-- **[OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics](https://arxiv.org/abs/2612.18501)** — `49 upvotes` (Yixiong Chen, Yue Ma, Shujia Liang et al.)
-- **[NexTron: Next-Generation Training Engine for Frontier Models](https://arxiv.org/abs/2612.20313)** — `25 upvotes` (Zhengqing Yuan, Jiahao Li, Qin Zhang)
+- **[NexTron: Next-Generation Training Engine for Frontier Models](https://arxiv.org/abs/2612.20313)** — `80 upvotes` (Zhengqing Yuan, Jiahao Li, Qin Zhang)
+- **[ArcheOne-3D: Grounding Any 3D Object in the Wild](https://arxiv.org/abs/2612.19038)** — `71 upvotes` (Dingkang Liang, Sifan Tu, Yilin Zhao et al.)
+- **[Thanks for Failing: Better Test-Time Search from Wrong Attempts](https://arxiv.org/abs/2612.21487)** — `46 upvotes` (Zirui Wang, Shishir G. Patil, Han Zhang et al.)
 
 ### ⚡ Trend Açık Kaynak Projeleri
-- **[tensorflow/tensorflow](https://github.com/tensorflow/tensorflow)** (⭐ `200,377`) — An Open Source Machine Learning Framework for Everyone
-- **[f/prompts.chat](https://github.com/f/prompts.chat)** (⭐ `180,056`) — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
-- **[huggingface/transformers](https://github.com/huggingface/transformers)** (⭐ `169,832`) — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. 
+- **[tensorflow/tensorflow](https://github.com/tensorflow/tensorflow)** (⭐ `200,160`) — An Open Source Machine Learning Framework for Everyone
+- **[f/prompts.chat](https://github.com/f/prompts.chat)** (⭐ `180,113`) — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
+- **[huggingface/transformers](https://github.com/huggingface/transformers)** (⭐ `169,884`) — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. 
 
 ## 📚 Arşiv
 | Tarih | Rapor |
 | :--- | :--- |
+| 2026-12-16 | [Raporu İncele](reports/2026-12-16.md) |
 | 2026-12-15 | [Raporu İncele](reports/2026-12-15.md) |
 | 2026-12-14 | [Raporu İncele](reports/2026-12-14.md) |
 | 2026-12-13 | [Raporu İncele](reports/2026-12-13.md) |
@@ -51,7 +52,6 @@
 | 2026-11-16 | [Raporu İncele](reports/2026-11-16.md) |
 | 2026-11-15 | [Raporu İncele](reports/2026-11-15.md) |
 | 2026-11-14 | [Raporu İncele](reports/2026-11-14.md) |
-| 2026-11-13 | [Raporu İncele](reports/2026-11-13.md) |
 
 ---
 
