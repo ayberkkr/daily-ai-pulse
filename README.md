@@ -7,17 +7,17 @@
 ![Last Updated](https://img.shields.io/badge/Son%20G%C3%BCncelleme-2026-12-16-amber)
 
 ## 🚀 Günün Radarı (2026-12-16)
-> En son güncelleme: **16 December 2026, 07:13 TRT** | [Tüm Raporu Oku →](reports/2026-12-16.md)
+> En son güncelleme: **16 December 2026, 22:22 TRT** | [Tüm Raporu Oku →](reports/2026-12-16.md)
 
 ### 📄 Öne Çıkan AI Makaleleri
-- **[NexTron: Next-Generation Training Engine for Frontier Models](https://arxiv.org/abs/2612.20313)** — `80 upvotes` (Zhengqing Yuan, Jiahao Li, Qin Zhang)
-- **[ArcheOne-3D: Grounding Any 3D Object in the Wild](https://arxiv.org/abs/2612.19038)** — `71 upvotes` (Dingkang Liang, Sifan Tu, Yilin Zhao et al.)
-- **[Thanks for Failing: Better Test-Time Search from Wrong Attempts](https://arxiv.org/abs/2612.21487)** — `46 upvotes` (Zirui Wang, Shishir G. Patil, Han Zhang et al.)
+- **[360°-JEPA: Latent Prediction Is All You Need](https://arxiv.org/abs/2612.22573)** — `218 upvotes` (Yao Zhang, Shijie Lian, Bin Yu et al.)
+- **[HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds](https://arxiv.org/abs/2612.22396)** — `83 upvotes` (Hao Ai, Qi Cai, Jingwen Chen et al.)
+- **[Just-in-Time Worlds: An Agentic World Model That Grows Where You Go](https://arxiv.org/abs/2612.22951)** — `59 upvotes` (Canyu Zhao, Xunzhi Xiang, Zhu Yu et al.)
 
 ### ⚡ Trend Açık Kaynak Projeleri
-- **[tensorflow/tensorflow](https://github.com/tensorflow/tensorflow)** (⭐ `200,160`) — An Open Source Machine Learning Framework for Everyone
-- **[f/prompts.chat](https://github.com/f/prompts.chat)** (⭐ `180,113`) — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
-- **[huggingface/transformers](https://github.com/huggingface/transformers)** (⭐ `169,884`) — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. 
+- **[tensorflow/tensorflow](https://github.com/tensorflow/tensorflow)** (⭐ `200,178`) — An Open Source Machine Learning Framework for Everyone
+- **[f/prompts.chat](https://github.com/f/prompts.chat)** (⭐ `180,150`) — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
+- **[huggingface/transformers](https://github.com/huggingface/transformers)** (⭐ `169,911`) — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. 
 
 ## 📚 Arşiv
 | Tarih | Rapor |
