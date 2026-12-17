@@ -4,24 +4,25 @@
 
 [![Daily Pulse](https://github.com/ayberkkr/daily-ai-pulse/actions/workflows/daily-pulse.yml/badge.svg)](https://github.com/ayberkkr/daily-ai-pulse/actions/workflows/daily-pulse.yml)
 ![License](https://img.shields.io/badge/License-MIT-blue.svg)
-![Last Updated](https://img.shields.io/badge/Son%20G%C3%BCncelleme-2026-12-16-amber)
+![Last Updated](https://img.shields.io/badge/Son%20G%C3%BCncelleme-2026-12-17-amber)
 
-## 🚀 Günün Radarı (2026-12-16)
-> En son güncelleme: **16 December 2026, 22:22 TRT** | [Tüm Raporu Oku →](reports/2026-12-16.md)
+## 🚀 Günün Radarı (2026-12-17)
+> En son güncelleme: **17 December 2026, 18:41 TRT** | [Tüm Raporu Oku →](reports/2026-12-17.md)
 
 ### 📄 Öne Çıkan AI Makaleleri
-- **[360°-JEPA: Latent Prediction Is All You Need](https://arxiv.org/abs/2612.22573)** — `218 upvotes` (Yao Zhang, Shijie Lian, Bin Yu et al.)
-- **[HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds](https://arxiv.org/abs/2612.22396)** — `83 upvotes` (Hao Ai, Qi Cai, Jingwen Chen et al.)
-- **[Just-in-Time Worlds: An Agentic World Model That Grows Where You Go](https://arxiv.org/abs/2612.22951)** — `59 upvotes` (Canyu Zhao, Xunzhi Xiang, Zhu Yu et al.)
+- **[Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI](https://arxiv.org/abs/2612.21936)** — `190 upvotes` (Chaozhuo Li, Xin Yao, Yuhui Wang et al.)
+- **[What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction](https://arxiv.org/abs/2612.11568)** — `97 upvotes` (Yang Liu, Bo Wang, Enxi Wang et al.)
+- **[Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation](https://arxiv.org/abs/2612.25958)** — `53 upvotes` (Lionel Deng, Muyuan Lin, Jason Chen et al.)
 
 ### ⚡ Trend Açık Kaynak Projeleri
-- **[tensorflow/tensorflow](https://github.com/tensorflow/tensorflow)** (⭐ `200,178`) — An Open Source Machine Learning Framework for Everyone
-- **[f/prompts.chat](https://github.com/f/prompts.chat)** (⭐ `180,150`) — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
-- **[huggingface/transformers](https://github.com/huggingface/transformers)** (⭐ `169,911`) — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. 
+- **[tensorflow/tensorflow](https://github.com/tensorflow/tensorflow)** (⭐ `200,204`) — An Open Source Machine Learning Framework for Everyone
+- **[f/prompts.chat](https://github.com/f/prompts.chat)** (⭐ `180,211`) — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
+- **[huggingface/transformers](https://github.com/huggingface/transformers)** (⭐ `169,952`) — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. 
 
 ## 📚 Arşiv
 | Tarih | Rapor |
 | :--- | :--- |
+| 2026-12-17 | [Raporu İncele](reports/2026-12-17.md) |
 | 2026-12-16 | [Raporu İncele](reports/2026-12-16.md) |
 | 2026-12-15 | [Raporu İncele](reports/2026-12-15.md) |
 | 2026-12-14 | [Raporu İncele](reports/2026-12-14.md) |
@@ -51,7 +52,6 @@
 | 2026-11-17 | [Raporu İncele](reports/2026-11-17.md) |
 | 2026-11-16 | [Raporu İncele](reports/2026-11-16.md) |
 | 2026-11-15 | [Raporu İncele](reports/2026-11-15.md) |
-| 2026-11-14 | [Raporu İncele](reports/2026-11-14.md) |
 
 ---
 
