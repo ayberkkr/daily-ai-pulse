@@ -4,24 +4,25 @@
 
 [![Daily Pulse](https://github.com/ayberkkr/daily-ai-pulse/actions/workflows/daily-pulse.yml/badge.svg)](https://github.com/ayberkkr/daily-ai-pulse/actions/workflows/daily-pulse.yml)
 ![License](https://img.shields.io/badge/License-MIT-blue.svg)
-![Last Updated](https://img.shields.io/badge/Son%20G%C3%BCncelleme-2026-12-20-amber)
+![Last Updated](https://img.shields.io/badge/Son%20G%C3%BCncelleme-2026-12-21-amber)
 
-## 🚀 Günün Radarı (2026-12-20)
-> En son güncelleme: **20 December 2026, 18:09 TRT** | [Tüm Raporu Oku →](reports/2026-12-20.md)
+## 🚀 Günün Radarı (2026-12-21)
+> En son güncelleme: **21 December 2026, 21:46 TRT** | [Tüm Raporu Oku →](reports/2026-12-21.md)
 
 ### 📄 Öne Çıkan AI Makaleleri
-- **[AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks](https://arxiv.org/abs/2612.23279)** — `91 upvotes` (Kirill Borodin, Maxim Maslov, Vasilii Kudryavtsev et al.)
-- **[ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments](https://arxiv.org/abs/2612.28817)** — `85 upvotes` (Haoyuan Chen, Shuo Liang, Hexin Wang et al.)
-- **[ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices](https://arxiv.org/abs/2612.29160)** — `67 upvotes` (Zhixuan Liu, Ziyue Xu, Yixing Zhang et al.)
+- **[Demystifying Thinking With Images](https://arxiv.org/abs/2612.12272)** — `124 upvotes` (Bingyang Wang, Xinyan Velocity Yu, Yunjie Tian et al.)
+- **[ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments](https://arxiv.org/abs/2612.28817)** — `89 upvotes` (Haoyuan Chen, Shuo Liang, Hexin Wang et al.)
+- **[Delta3R: Delta Memory for Streaming 3D Reconstruction](https://arxiv.org/abs/2612.31363)** — `81 upvotes` (Yang Liu, Zhenwei Wang, Yijia Guo et al.)
 
 ### ⚡ Trend Açık Kaynak Projeleri
-- **[tensorflow/tensorflow](https://github.com/tensorflow/tensorflow)** (⭐ `200,276`) — An Open Source Machine Learning Framework for Everyone
-- **[f/prompts.chat](https://github.com/f/prompts.chat)** (⭐ `180,419`) — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
-- **[huggingface/transformers](https://github.com/huggingface/transformers)** (⭐ `170,046`) — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. 
+- **[tensorflow/tensorflow](https://github.com/tensorflow/tensorflow)** (⭐ `200,289`) — An Open Source Machine Learning Framework for Everyone
+- **[f/prompts.chat](https://github.com/f/prompts.chat)** (⭐ `180,476`) — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
+- **[huggingface/transformers](https://github.com/huggingface/transformers)** (⭐ `170,093`) — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. 
 
 ## 📚 Arşiv
 | Tarih | Rapor |
 | :--- | :--- |
+| 2026-12-21 | [Raporu İncele](reports/2026-12-21.md) |
 | 2026-12-20 | [Raporu İncele](reports/2026-12-20.md) |
 | 2026-12-19 | [Raporu İncele](reports/2026-12-19.md) |
 | 2026-12-18 | [Raporu İncele](reports/2026-12-18.md) |
@@ -51,7 +52,6 @@
 | 2026-11-21 | [Raporu İncele](reports/2026-11-21.md) |
 | 2026-11-20 | [Raporu İncele](reports/2026-11-20.md) |
 | 2026-11-19 | [Raporu İncele](reports/2026-11-19.md) |
-| 2026-11-18 | [Raporu İncele](reports/2026-11-18.md) |
 
 ---
 
