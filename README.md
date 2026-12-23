@@ -4,24 +4,25 @@
 
 [![Daily Pulse](https://github.com/ayberkkr/daily-ai-pulse/actions/workflows/daily-pulse.yml/badge.svg)](https://github.com/ayberkkr/daily-ai-pulse/actions/workflows/daily-pulse.yml)
 ![License](https://img.shields.io/badge/License-MIT-blue.svg)
-![Last Updated](https://img.shields.io/badge/Son%20G%C3%BCncelleme-2026-12-22-amber)
+![Last Updated](https://img.shields.io/badge/Son%20G%C3%BCncelleme-2026-12-23-amber)
 
-## 🚀 Günün Radarı (2026-12-22)
-> En son güncelleme: **22 December 2026, 19:34 TRT** | [Tüm Raporu Oku →](reports/2026-12-22.md)
+## 🚀 Günün Radarı (2026-12-23)
+> En son güncelleme: **23 December 2026, 19:25 TRT** | [Tüm Raporu Oku →](reports/2026-12-23.md)
 
 ### 📄 Öne Çıkan AI Makaleleri
-- **[Self-Managing Agent Teams Achieve Collective Intelligence](https://arxiv.org/abs/2612.34628)** — `161 upvotes` (Xinglang Zhang, Hang Li, Donglin Bai et al.)
-- **[CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery](https://arxiv.org/abs/2612.18102)** — `126 upvotes` (Yiyang Chen, Longfei Chen, Junjie Li et al.)
-- **[Ichnia: From General to Medical Deep Research](https://arxiv.org/abs/2612.34550)** — `43 upvotes` (The Ichnia Project Team)
+- **[WorkX: A Privacy-first and Cost-efficient AI Assistant](https://arxiv.org/abs/2612.36899)** — `92 upvotes` (DreamX Team, Yong Wang, Xiangxiang Chu et al.)
+- **[MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](https://arxiv.org/abs/2612.35593)** — `80 upvotes` (Chang Nie, Xiaoyu Liu, Yuhao Ji et al.)
+- **[Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots](https://arxiv.org/abs/2612.35514)** — `74 upvotes` (Runpei Dong, Xialin He, Saurabh Gupta et al.)
 
 ### ⚡ Trend Açık Kaynak Projeleri
-- **[tensorflow/tensorflow](https://github.com/tensorflow/tensorflow)** (⭐ `200,306`) — An Open Source Machine Learning Framework for Everyone
-- **[f/prompts.chat](https://github.com/f/prompts.chat)** (⭐ `180,559`) — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
-- **[huggingface/transformers](https://github.com/huggingface/transformers)** (⭐ `170,152`) — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. 
+- **[tensorflow/tensorflow](https://github.com/tensorflow/tensorflow)** (⭐ `200,335`) — An Open Source Machine Learning Framework for Everyone
+- **[f/prompts.chat](https://github.com/f/prompts.chat)** (⭐ `180,688`) — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
+- **[huggingface/transformers](https://github.com/huggingface/transformers)** (⭐ `170,198`) — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. 
 
 ## 📚 Arşiv
 | Tarih | Rapor |
 | :--- | :--- |
+| 2026-12-23 | [Raporu İncele](reports/2026-12-23.md) |
 | 2026-12-22 | [Raporu İncele](reports/2026-12-22.md) |
 | 2026-12-21 | [Raporu İncele](reports/2026-12-21.md) |
 | 2026-12-20 | [Raporu İncele](reports/2026-12-20.md) |
@@ -51,7 +52,6 @@
 | 2026-11-24 | [Raporu İncele](reports/2026-11-24.md) |
 | 2026-11-22 | [Raporu İncele](reports/2026-11-22.md) |
 | 2026-11-21 | [Raporu İncele](reports/2026-11-21.md) |
-| 2026-11-20 | [Raporu İncele](reports/2026-11-20.md) |
 
 ---
 
