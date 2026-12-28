@@ -4,24 +4,25 @@
 
 [![Daily Pulse](https://github.com/ayberkkr/daily-ai-pulse/actions/workflows/daily-pulse.yml/badge.svg)](https://github.com/ayberkkr/daily-ai-pulse/actions/workflows/daily-pulse.yml)
 ![License](https://img.shields.io/badge/License-MIT-blue.svg)
-![Last Updated](https://img.shields.io/badge/Son%20G%C3%BCncelleme-2026-12-27-amber)
+![Last Updated](https://img.shields.io/badge/Son%20G%C3%BCncelleme-2026-12-28-amber)
 
-## 🚀 Günün Radarı (2026-12-27)
-> En son güncelleme: **27 December 2026, 18:58 TRT** | [Tüm Raporu Oku →](reports/2026-12-27.md)
+## 🚀 Günün Radarı (2026-12-28)
+> En son güncelleme: **28 December 2026, 22:54 TRT** | [Tüm Raporu Oku →](reports/2026-12-28.md)
 
 ### 📄 Öne Çıkan AI Makaleleri
-- **[3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](https://arxiv.org/abs/2612.41291)** — `227 upvotes` (Yuanhang Xiao, Weijia Zhang, Qiyi Wang et al.)
-- **[RSIBench: Can AI Agents Improve Their Own Harnesses?](https://arxiv.org/abs/2612.41450)** — `185 upvotes` (Yuxuan Zhang, Haoxiang Cao, Weicheng Gu et al.)
-- **[ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM](https://arxiv.org/abs/2612.32186)** — `78 upvotes` (Mingfei Lu, Xixuan Hao, Zinuo Li et al.)
+- **[3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](https://arxiv.org/abs/2612.41291)** — `240 upvotes` (Yuanhang Xiao, Weijia Zhang, Qiyi Wang et al.)
+- **[RSIBench: Can AI Agents Improve Their Own Harnesses?](https://arxiv.org/abs/2612.41450)** — `192 upvotes` (Yuxuan Zhang, Haoxiang Cao, Weicheng Gu et al.)
+- **[One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction](https://arxiv.org/abs/2612.41456)** — `83 upvotes` (Yiran Guan, Cheng Wang, Yuhan Liu et al.)
 
 ### ⚡ Trend Açık Kaynak Projeleri
-- **[tensorflow/tensorflow](https://github.com/tensorflow/tensorflow)** (⭐ `200,373`) — An Open Source Machine Learning Framework for Everyone
-- **[f/prompts.chat](https://github.com/f/prompts.chat)** (⭐ `181,661`) — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
-- **[huggingface/transformers](https://github.com/huggingface/transformers)** (⭐ `170,408`) — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. 
+- **[tensorflow/tensorflow](https://github.com/tensorflow/tensorflow)** (⭐ `200,412`) — An Open Source Machine Learning Framework for Everyone
+- **[f/prompts.chat](https://github.com/f/prompts.chat)** (⭐ `181,723`) — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
+- **[huggingface/transformers](https://github.com/huggingface/transformers)** (⭐ `170,463`) — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. 
 
 ## 📚 Arşiv
 | Tarih | Rapor |
 | :--- | :--- |
+| 2026-12-28 | [Raporu İncele](reports/2026-12-28.md) |
 | 2026-12-27 | [Raporu İncele](reports/2026-12-27.md) |
 | 2026-12-26 | [Raporu İncele](reports/2026-12-26.md) |
 | 2026-12-25 | [Raporu İncele](reports/2026-12-25.md) |
@@ -51,7 +52,6 @@
 | 2026-11-29 | [Raporu İncele](reports/2026-11-29.md) |
 | 2026-11-28 | [Raporu İncele](reports/2026-11-28.md) |
 | 2026-11-27 | [Raporu İncele](reports/2026-11-27.md) |
-| 2026-11-26 | [Raporu İncele](reports/2026-11-26.md) |
 
 ---
 
